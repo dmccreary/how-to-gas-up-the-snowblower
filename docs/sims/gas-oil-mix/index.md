@@ -1,9 +1,9 @@
 ---
 title: Gas and Oil Mix Calculator
 description: Interactive p5.js MicroSim to calculate two-cycle gas and oil mixtures.
-image: /sims/gas-oil-mix/gas-oil-mix.png
-og:image: /sims/gas-oil-mix/gas-oil-mix.png
-twitter:image: /sims/gas-oil-mix/gas-oil-mix.png
+image: sims/gas-oil-mix/gas-oil-mix.png
+og:image: sims/gas-oil-mix/gas-oil-mix.png
+twitter:image: sims/gas-oil-mix/gas-oil-mix.png
 social:
    cards: false
 quality_score: 85
